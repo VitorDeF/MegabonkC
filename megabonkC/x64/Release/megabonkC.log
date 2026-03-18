@@ -1,0 +1,13 @@
+﻿  dllmain.cpp
+C:\dev\megabonkC\dllmain.cpp(242,6): warning C4326: tipo de retorno de 'main' deve ser 'int' em vez de 'void'
+  (compilando o arquivo fonte '/dllmain.cpp')
+  
+  0 of 24 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflita com uso de outras bibliotecas; use /NODEFAULTLIB:library
+  Gerando código
+  Finalizada a geração de código
+  megabonkC.vcxproj -> C:\dev\megabonkC\x64\Release\megabonkC.dll
+  'pwsh.exe' não é reconhecido como um comando interno
+  ou externo, um programa operável ou um arquivo em lotes.
